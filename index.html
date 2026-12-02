@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crypto Price Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <h1>Crypto Price Tracker</h1>
+      <p id="updated" class="muted">Loading market data…</p>
+    </div>
+    <div class="controls">
+      <input id="search" type="search" placeholder="Filter by name or symbol" aria-label="Filter coins" autocomplete="off">
+      <button id="refresh" type="button">Refresh</button>
+    </div>
+  </header>
+
+  <p id="error" class="error" role="alert" hidden></p>
+  <div id="loader" class="loader" aria-label="Loading"></div>
+  <main id="grid" class="grid"></main>
+  <p id="empty" class="muted center" hidden>No coins match your search.</p>
+  <script src="script.js"></script>
+</body>
+</html>
